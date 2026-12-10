@@ -5,8 +5,8 @@ class Authentication:
     """Manage user authentication and login restrictions."""
 
     def __init__(self):
-        self.username = "deepika"
-        self.password = "Deepika@123"
+        self.username = "user123"
+        self.password = "Givemetheykey123"
         self.max_attempts = 3
         self.lockout_duration = 300
         self.failed_attempts = 0
