@@ -3,5 +3,5 @@ Song: Perfect | Singer: Ed Sheeran | Genre: Pop
 Song: Believer | Singer: Imagine Dragons | Genre: Rock
 
 Playlist: My Favourite Music
-Song:  Shape of You | Singer: Ed Sheeran | Genre: Pop
+Song: Shape of You | Singer: Ed Sheeran | Genre: Pop
 
