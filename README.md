@@ -1,69 +1,63 @@
 # CET3016 Music Playlist Sorter
 
-## Project overview
-
-The Music Playlist Sorter is a Python-based application that allows users
-to create and manage music playlists. It provides features for adding,
-editing, removing, sorting, and shuffling songs, as well as renaming and
-deleting playlists and identifying duplicate songs.
+## Project Overview
+The Music Playlist Sorter is a Python console-based application that allows authenticated users to create and manage music playlists.
 
 ## Features
-
-- User authentication
+- User authentication with login restrictions
 - Create and view playlists
-- Add, edit, and remove songs
-- Sort and shuffle songs
-- Detect duplicate songs
+- Add songs with song name, singer and genre
+- Change song details
+- Remove songs from playlists
+- Sort songs alphabetically
+- Shuffle songs
+- Sort playlists alphabetically
+- Find duplicate songs across playlists
 - Rename playlists
 - Delete playlists
-- Export playlists to a text file
 - Import playlists from a text file
+- Export playlists to a text file
 
-## Technologies used
-
+## Technologies Used
 - Python 3
-- Object-Oriented Programming (OOP)
+- Object-Oriented Programming
 - Python unittest framework
 - File handling
-- Virtual environment
 
 ## Project Structure
-
 - main.py: Main application and menu
-- authentication.py: User authentication
+- authentication.py: Authentication and login restrictions
 - song.py: Song class
 - playlist.py: Playlist operations
 - playlist_manager.py: Playlist management
 - file_manager.py: Import and export functionality
-- tests/: Automated unit tests
-- playlists.txt: Playlist data file
+- tests/: Automated tests
+- playlists.txt: Sample playlist data
 
-## Installation and setup
+## Installation
 
-Create and activate a virtual environment:
+Create a virtual environment:
 
-```sh
-python3 -m venv .venv
-source .venv/bin/activate
-```
+    python3 -m venv .venv
 
-## Run the Application
+Activate it:
 
-```sh
-python main.py
-```
+    source .venv/bin/activate
+
+## Run Application
+
+    python main.py
 
 ## Run Automated Tests
 
-```sh
-python -m unittest discover -v
-```
+    python -m unittest discover -v
 
-## Check Python Compilation
+## Check Compilation
 
-```sh
-python -m compileall -q .
-```
+    python -m py_compile *.py
 
 ## Author
-Deepika Kafle
+Om Prakash Sah
+
+## Project
+CET3016 Enterprise Software Engineering
