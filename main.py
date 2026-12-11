@@ -25,13 +25,12 @@ def main():
     print("       MUSIC PLAYLIST SORTER")
     print("=" * 45)
 
-    # User authentication
-    username = input("Enter username: ")
-    password = input("Enter password: ")
-
-    if not auth.authenticate(username, password):
-        print("Access denied. Exiting application.")
-        return
+    # Keep the application at the login prompt while the lockout is active.
+    authenticated = False
+    while not authenticated:
+        username = input("Enter username: ")
+        password = input("Enter password: ")
+        authenticated = auth.authenticate(username, password)
 
     while True:
         print("\n========== MAIN MENU ==========")

@@ -1,24 +1,26 @@
-cat > README.md <<'EOF'
 # CET3016 Music Playlist Sorter
 
-## Project Overview
+## Project overview
+
 The Music Playlist Sorter is a Python-based application that allows users
 to create and manage music playlists. It provides features for adding,
-removing, sorting, renaming and deleting playlists, as well as identifying
-duplicate songs.
+editing, removing, sorting, and shuffling songs, as well as renaming and
+deleting playlists and identifying duplicate songs.
 
 ## Features
+
 - User authentication
 - Create and view playlists
-- Add and remove songs
-- Sort songs alphabetically
+- Add, edit, and remove songs
+- Sort and shuffle songs
 - Detect duplicate songs
 - Rename playlists
 - Delete playlists
 - Export playlists to a text file
 - Import playlists from a text file
 
-## Technologies Used
+## Technologies used
+
 - Python 3
 - Object-Oriented Programming (OOP)
 - Python unittest framework
@@ -26,6 +28,7 @@ duplicate songs.
 - Virtual environment
 
 ## Project Structure
+
 - main.py: Main application and menu
 - authentication.py: User authentication
 - song.py: Song class
@@ -35,25 +38,32 @@ duplicate songs.
 - tests/: Automated unit tests
 - playlists.txt: Playlist data file
 
-## Installation and Setup
+## Installation and setup
 
 Create and activate a virtual environment:
 
-    python3 -m venv .venv
-    source .venv/bin/activate
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+```
 
 ## Run the Application
 
-    python main.py
+```sh
+python main.py
+```
 
 ## Run Automated Tests
 
-    python -m unittest discover -v
+```sh
+python -m unittest discover -v
+```
 
 ## Check Python Compilation
 
-    python -m compileall -q .
+```sh
+python -m compileall -q .
+```
 
 ## Author
 Deepika Kafle
-EOF
